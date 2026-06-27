@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L'Univers des Héritiers — Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-orb bg-orb-one"></div>
+  <div class="bg-orb bg-orb-two"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
+      <span class="brand-spark">✦</span>
+      <span>L'Univers<br>des Héritiers</span>
+    </a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="#accueil">Accueil</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#heroesGallerySection">Héros</a>
+      <a href="#resultat">Résultat</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="accueil" class="hero-section panel">
+      <p class="eyebrow">Test de destinée</p>
+      <h1>Quel héros sommeille en toi&nbsp;?</h1>
+      <p class="lead">Réponds aux questions et découvre ton véritable héritage.</p>
+      <button id="startBtn" class="primary-btn">Commencer l'aventure</button>
+    </section>
+
+    <section id="quiz" class="quiz-section panel hidden" aria-live="polite">
+      <div class="quiz-topline">
+        <span id="questionCounter">Question 1 / 8</span>
+        <span id="progressPercent">0%</span>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+
+      <h2 id="questionText"></h2>
+      <div id="answers" class="answers-grid"></div>
+
+      <button id="backBtn" class="secondary-btn">Retour</button>
+    </section>
+
+    <section id="resultat" class="result-section panel hidden">
+      <p class="eyebrow">Ton héritage est révélé</p>
+      <h2 id="resultIntroTitle">Un symbole répond à ton âme.</h2>
+
+      <div class="result-layout">
+        <div class="result-visual">
+          <img id="resultSymbol" class="result-symbol" src="" alt="Symbole du héros révélé">
+          <button id="discoverBtn" class="primary-btn discover-btn">Découvrir qui tu es</button>
+          <img id="resultImage" class="result-portrait hidden" src="" alt="">
+        </div>
+
+        <div id="resultDetails" class="result-details hidden">
+          <h3 id="resultName"></h3>
+          <p id="resultSubtitle" class="result-subtitle"></p>
+          <blockquote id="resultQuote"></blockquote>
+          <p id="resultDescription" class="result-description"></p>
+          <div id="resultStats" class="stats-grid"></div>
+          <button id="restartBtn" class="secondary-btn restart-btn">Refaire le quiz</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="heroesGallerySection" class="gallery-section">
+      <p class="eyebrow">Galerie</p>
+      <h2>Les Héritiers</h2>
+      <div id="heroesGallery" class="heroes-gallery"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
