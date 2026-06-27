@@ -4,8 +4,8 @@ const heroes = {
     subtitle: "La Sage Cancéreuse",
     quote: "La douleur détruit les faibles… moi, elle m'a forgée.",
     description: "Tu avances même quand tout devrait t'arrêter. Tu transformes tes blessures en force, et ta présence rassure autant qu'elle terrifie.",
-    symbol: "assets/heroes/daia.webp",
-    portrait: "assets/portraits/daia.webp",
+    symbol: "daia.webp",
+    portrait: "daias.webp",
     stats: { Force: 15, Sagesse: 14, Constitution: 13 }
   },
   berk: {
@@ -13,8 +13,8 @@ const heroes = {
     subtitle: "Le Chasseur",
     quote: "Je ne chasse pas pour tuer. Je chasse pour protéger.",
     description: "Tu es loyal, solide, instinctif. Quand quelqu'un compte pour toi, tu es capable de traverser la montagne entière.",
-    symbol: "assets/heroes/berk.webp",
-    portrait: "assets/portraits/berk.webp",
+    symbol: "berk.webp",
+    portrait: "berks.webp",
     stats: { Force: 16, Courage: 15, Instinct: 14 }
   },
   neon: {
@@ -22,8 +22,8 @@ const heroes = {
     subtitle: "Le lanceur de dés",
     quote: "Le hasard n'existe pas. Il attend juste qu'on l'écoute.",
     description: "Tu es attiré par l'étrange, les secrets et les choix impossibles. Tu vois des signes là où les autres ne voient que du silence.",
-    symbol: "assets/heroes/neon.webp",
-    portrait: "assets/portraits/neon.webp",
+    symbol: "neon.webp",
+    portrait: "neons.webp",
     stats: { Chance: 16, Magie: 15, Curiosité: 14 }
   },
   taliss: {
@@ -31,8 +31,8 @@ const heroes = {
     subtitle: "La Sirène Déchue",
     quote: "Même sans yeux, je vois la vérité des âmes.",
     description: "Tu portes une grande douleur, mais aussi une profondeur rare. Tu ressens ce que les autres cachent et tu avances avec une grâce inquiétante.",
-    symbol: "assets/heroes/taliss.webp",
-    portrait: "assets/portraits/taliss.webp",
+    symbol: "taliss.webp",
+    portrait: "talisss.webp",
     stats: { Intuition: 16, Volonté: 15, Charisme: 13 }
   },
   mui: {
@@ -40,8 +40,8 @@ const heroes = {
     subtitle: "Le Voodoiste",
     quote: "Je souris, même quand le jugement me suit.",
     description: "Tu parais léger, mais ton esprit observe tout. Tu sais survivre, improviser, et protéger les tiens dans l'ombre.",
-    symbol: "assets/heroes/mui.webp",
-    portrait: "assets/portraits/mui.webp",
+    symbol: "mui.webp",
+    portrait: "muis.webp",
     stats: { Dextérité: 15, Ruse: 16, Soutien: 14 }
   },
   renom: {
@@ -49,8 +49,8 @@ const heroes = {
     subtitle: "Le Frêle Combattant",
     quote: "Je tombe souvent. C'est pour ça que je sais me relever.",
     description: "Tu n'es pas celui qu'on remarque au début, mais tu caches une détermination monstrueuse. Plus tu frôles la limite, plus tu deviens dangereux.",
-    symbol: "assets/heroes/renom.webp",
-    portrait: "assets/portraits/renom.webp",
+    symbol: "renom.webp",
+    portrait: "renoms.webp",
     stats: { Résilience: 17, Vitesse: 14, Audace: 13 }
   },
   leffel: {
@@ -58,8 +58,8 @@ const heroes = {
     subtitle: "La danseuse du vent",
     quote: "Le vent ne fuit pas. Il choisit son chemin.",
     description: "Tu es rapide, malin et créatif. Tu préfères gagner par le mouvement, l'esquive et l'idée que personne n'avait vue venir.",
-    symbol: "assets/heroes/leffel.webp",
-    portrait: "assets/portraits/leffel.webp",
+    symbol: "leffel.webp",
+    portrait: "leffels.webp",
     stats: { Agilité: 16, Créativité: 15, Précision: 14 }
   },
   dora: {
@@ -67,8 +67,8 @@ const heroes = {
     subtitle: "L'Exploratrice",
     quote: "Chaque ruine cache une porte. Chaque porte cache un choix.",
     description: "Tu veux comprendre le monde. Tu avances vers l'inconnu, non par inconscience, mais parce que les secrets t'appellent.",
-    symbol: "assets/heroes/dora.webp",
-    portrait: "assets/portraits/dora.webp",
+    symbol: "dora.webp",
+    portrait: "doras.webp",
     stats: { Exploration: 16, Esprit: 14, Courage: 13 }
   }
 };
